@@ -66,7 +66,7 @@ export const EXPERIENCE = [
     ],
   },
   {
-    period: "Aug 2026 — Present",
+    period: "Aug 2026 — Dec 2026",
     role: "President – Cybersecurity Club",
     company: "California State University, Dominguez Hills · Carson, CA",
     bullets: [
