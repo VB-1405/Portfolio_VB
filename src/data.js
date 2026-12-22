@@ -52,14 +52,25 @@ export const EXPERIENCE = [
       "Conduct simulated web application attacks (XSS, SQLi, file/command injection) to validate client security controls.",
       "Perform OS-level attack simulations — privilege escalation, credential-based lateral movement (T1078, T1550.002) — mapped to MITRE ATT&CK for client reporting.",
       "Validate XDR/EDR detection coverage and tune alert logic based on identified gaps.",
+      "Run 10+ web and OS attack simulations per engagement to validate SIEM and XDR detection, find 4–6 detection gaps each, and deliver remediation recommendations in 15+ written reports.",
+      "Compile monthly SOC reports from Seceon platform data for a client, and deployed Sophos Connect VPN profiles with certificate and pre-shared-key authentication.",
+      "Built a severity-routed alert escalation system (n8n, Node.js, Postgres, JWT auth) with 30/120/180-minute SLA tiers and per-alert history for analysts.",
     ],
   },
   {
-    period: "May 2025 — Present",
+    period: "May 2025 — Dec 2026",
     role: "Math Tutor, RISE Program",
     company: "Toro Auxiliary Partners · CSUDH",
     bullets: [
       "1:1 and small-group tutoring — built the ability to break down complex technical concepts for non-technical audiences, directly applicable to communicating security incidents and risk to stakeholders.",
+    ],
+  },
+  {
+    period: "Aug 2026 — Present",
+    role: "President – Cybersecurity Club",
+    company: "California State University, Dominguez Hills · Carson, CA",
+    bullets: [
+      "Lead 4 officers and run workshops, a hybrid Toro Tech Day with 3 speaker sessions, and a custom CTF; manage annual recognition and renewal with Student Life.",
     ],
   },
 ];
@@ -89,6 +100,18 @@ export const PROJECTS = [
     link: "https://github.com/VB-1405/CYB-535-Mid-Term",
     desc: "8-stage automated pipeline using Jenkins, Docker, Kubernetes, SonarQube, and Trivy — covering build/test, static analysis, container scanning, and zero-downtime deployment.",
     tags: ["Jenkins", "Kubernetes", "SonarQube", "Trivy"],
+  },
+  {
+    name: "Agentic SOC",
+    private: true,
+    desc: "Designing LLM-driven triage and investigation agents on top of CTI Hub to summarize alerts, enrich IOCs, and prioritize cases for analyst review.",
+    tags: ["Python", "LLM agents", "CTI Hub"],
+  },
+  {
+    name: "WolfProxy",
+    private: true,
+    desc: "Building an HTTP intercepting proxy with SQLite logging, scope filtering, and MITRE ATT&CK tagging of traffic.",
+    tags: ["Python", "SQLite"],
   },
 ];
 
